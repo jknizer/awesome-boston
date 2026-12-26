@@ -23,10 +23,13 @@ Tourism core
 * Freedom Trail https://www.thefreedomtrail.org
 * Museum of Science https://www.mos.org
 * Duck Boats https://bostonducktours.com
-* Baseball - Red Sox/Fenway Park https://www.mlb.com/redsox
-* Football - Patriots https://www.patriots.com
-* Hockey - Bruins https://www.nhl.com/bruins/
-* Basketball - Celtics https://www.nba.com/celtics/
+* Ice Hockey https://www.thepwhl.com/en/teams/boston-fleet
+* Soccer https://bostonlegacyfc.com
+* Baseball https://www.womensprobaseballleague.com/teams/boston/ 
+* Men's Baseball - Red Sox/Fenway Park https://www.mlb.com/redsox
+* Men's Football - Patriots https://www.patriots.com
+* Men's Hockey - Bruins https://www.nhl.com/bruins/
+* Men's Basketball - Celtics https://www.nba.com/celtics/
 * MFA https://www.mfa.org
 * Public Transit https://www.mbta.com/guides/boston-visitor-guide
 * Airport https://www.massport.com/logan-airport/at-the-airport/flylogan-app
