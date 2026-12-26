@@ -5,7 +5,6 @@ Land Acknowledgment
 The greater Boston metro region where we work and play exists on land stolen from the first and ongoing indigineous custodians, specifically the Massachusee (Massachusett) & Wôpanâak (Wampanoag) First Nations Peoples; with particular recognition for the Patuxet (Pawtucket), Neponset, Naumkeag, Pocasset & Pokanoket tribes, who have traveled, lived, worked, and cared for their unceded lands in and around Boston for tens of thousands of years. I write this in hoping you'll join me in acknowledging this community, their elders both past and present, as well as future generations. This acknowledgement demonstrates a commitment to beginning the process of working to dismantle the ongoing legacies of settler colonialism. 
 
 
-
 Indigenous resources
 * Massachusetts Center for Native American Awareness https://www.mcnaa.org
 * National Urban Indian Family Coalition https://www.nuifc.org
@@ -88,13 +87,12 @@ Museums
 * Cambridge - Harvard Museum of Natural History https://www.hmnh.harvard.edu
 * Boston - Ether Dome https://en.wikipedia.org/wiki/Ether_Dome
 * Boston - Alexander Graham Bell reproduction https://www.bostonglobe.com/business/2018/08/30/this-boston-museum-off-limits-almost-everyone/sAm8s3xvNl2zg4L6jsiyXO/story.html
-* Boston - Institute for Contemporary Art https://www.icaboston.org
+* Boston - Institute for Contemporary Art (ICA) https://www.icaboston.org
 * Boston - West End Museum https://thewestendmuseum.org
 * Boston - Gibson House Museum https://www.thegibsonhouse.org
 * Boston - Nichols House Museum https://www.nicholshousemuseum.org
-* Boston - Tea Party Ship https://www.bostonteapartyship.com
 * Boston - Museum of African American History https://www.maah.org
-* Boston, Charlestown - USS Constitution
+* Boston, Charlestown - USS Constitution https://www.nps.gov/bost/learn/historyculture/ussconst.htm
 
 Parks/Hikes/Nature
 * Somerville tree map https://www.somervillema.gov/departments/ospcd/psuf/urban-forestry
@@ -108,7 +106,7 @@ Geeky/tech etc
 * Metropolitan Waterworks https://waterworksmuseum.org
 * Harvard Bridge Smoot Measurements https://www.atlasobscura.com/places/harvard-bridge-smoot-measurements
 * Pi bench https://www.atlasobscura.com/places/charles-river-esplanade-pi-plaque
-* Sunday Flea at MIT/Swapfest https://w1mx.mit.edu/flea-at-mit/
+* Sunday Flea at MIT/Swapfest (third sundays, April-October)  https://w1mx.mit.edu/flea-at-mit/
 * Bit Bar - Salem https://bit.bar
 
 Art
@@ -116,12 +114,14 @@ Art
 * Boston mural map https://www.boston.gov/departments/arts-and-culture/boston-mural-map
 * Cambridge public art map https://www.cambridgema.gov/arts/publicart/publicartmap
 * Cambridge - Central Square Art Walk https://theartwalkproject.com/central-square-art-walk
+* Cambridge - Graffiti Alley https://en.wikipedia.org/wiki/Modica_Way
 
 Books
 * Somerville, Davis - Narrative Bookshop https://www.narrativebookshop.com
 * Somerville, East - All She Wrote Books https://www.allshewrotebooks.com/
 * Cambridge, Harvard - Lovestruck https://lovestruckbooks.com
 * Cambridge, Harvard - Harvard Bookstore https://www.harvard.com/
+* Cambridge, Porter Square https://portersquarebooks.com
 * Beacon Hill Boston Athenaeum www.bostonathenaeum.org
 * Jamaica Plain - Lucy Parsons Infoshop https://www.lucyparsonscenter.org/bookshop
 * Downtown - Brattle Book Shop https://www.brattlebookshop.com/
@@ -129,34 +129,37 @@ Books
 * Boston, Newbury St - Trident https://www.tridentbookscafe.com/
   
 Comics & pop culture ephemera
-* Somerville, Davis - Comicazi (toys of your youth)
-* Somerville, Union - Hub Comics
-* Cambridge, Harvard - Million Year Picnic
+* Somerville, Davis - Comicazi (mini-museum of toys of your youth) https://www.comicazi.com
+* Somerville, Union - Hub Comics https://www.unionsquaremain.org/hub-comics
+* Cambridge, Harvard - Million Year Picnic https://www.themillionyearpicnic.com
 * Cambridge, Kendall https://comicopia.com
 * Newbury Comics https://www.newburycomics.com
-* Massachusetts Independent Comics Expo https://www.micexpo.org
+* Massachusetts Independent Comics Expo (annual) https://www.micexpo.org
 * Waltham - The Outer Limits https://eouterlimits.com
 * Worcester - That's Entertainment https://thatse.com
 
 Run
-* Hashers https://www.bostonhash.com
+* Hashers (boozy? run club) https://www.bostonhash.com
 * City on the Hills Trail https://www.bostontrails.org/cityonthehillstrail
 * Routes https://greatruns.com/location/boston-massachusetts/
 * Somerville Road Runners https://www.srr.org
 * Running clubs https://www.bostonmagazine.com/health/run-clubs-in-boston/
 * Running groups https://www.boston.com/community/readers-say/2025/04/17/the-best-boston-run-groups-2025/
 
-Gaming
-* Cambridge - DX Arcade
-* Somerville - Pop's Pinball
-* Pandemonium Books and Games
-* Dave and Busters
+Gaming - arcades, board/card games, escape rooms
+* Somerville, Union Square - Pop's Pinball Parlor https://www.popspinball.com
+* Cambridge, Central Square - Pandemonium Books and Games (big SFF, TTRPG, CCG collections) https://pandemoniumbooks.com
+* Dave and Busters (Woburn, Braintree, Natick) https://www.daveandbusters.com/us/en/about/locations 
+* Roxy's Arcade (maybe fully back in 2027?) https://roxysarcade.com
+* Edge of Elsewhere (escape room/puzzle complex new in 2026) https://www.edgeofelsewhere.com
+* Boda Borg (another puzzle complex, Malden) https://www.bodaborg.com/boston/
+* Pinball Map for MA https://pinballmap.com/map?address=massachusetts
 * Mar - Pax East https://east.paxsite.com
 * May - Anime Boston https://www.animeboston.com
 
 Meta - other compilation projects
 * Somerville attractions map by Eric Haines - SomeSights https://bit.ly/somesights 
-* Greater boston public access bathroom map - https://bathroomaccess.com
+* Greater boston public access bathroom map (poss not being updated in 2026) - https://bathroomaccess.com
 * https://en.wikipedia.org/wiki/Culture_in_Boston
 * https://www.meetup.com/find/us--ma--boston/
 * https://www.atlasobscura.com/things-to-do/boston-massachusetts 
@@ -208,12 +211,14 @@ Iconic Date Ideas
 * Movies (Brattle, Kendall, Regent, Somerville, Alamo Drafthouse, Chunky's, Coolidge Corner, West Newton, Harvard Film Archive, MoS or NEA IMAX, Mendon Drive-In)
 * Comedy Clubs/Improv shows
 * Drag scene
+* Rent a BlueBike and pedal out to Kickstand Cafe in Arlington MA
+* Use Eric's SomeSites map to generate a random stroll around Somerville https://erichaines.com/somewalk/
 
 Worthwhile Daytrips
-* Peabody Essex Museum
+* Peabody Essex Museum in Salem (exceeds expectations) https://www.pem.org
 * Providence, RI (RISD, Brown, Athenaeum, Nature Lab)
 * Cape Cod National Seashore
-* Provincetown/Truro MA
+* Provincetown/Truro MA (busiest with tourist stuff in summer but exceptional year round)
 * Kittery/Freeport Maine (giant LL Bean & Outlets)
 * Midcoast Maine (Belfast, Camden, Bucksport)
 * Portsmouth, NH
@@ -270,7 +275,7 @@ Subcultures
 * Free Fitness https://november-project.com/boston/
 * New England Randonneurs (long distance bicycles) https://ner.bike
   
-Comprehensive Lore
+Comprehensive Lore (see also https://en.wikipedia.org/wiki/Timeline_of_Boston)
 * 1605 Europeans show up, unfortunately https://en.wikipedia.org/wiki/Massachusett
 * 1630 Boston incorporates as town https://en.wikipedia.org/wiki/Boston
 * 1630 King’s Chapel Burying Ground founded https://en.wikipedia.org/wiki/King's_Chapel_Burying_Ground
@@ -287,15 +292,17 @@ Comprehensive Lore
 * 1921 Sacco and Vanzetti Trial https://en.wikipedia.org/wiki/Sacco_and_Vanzetti
 * 1958 Club Passim https://en.wikipedia.org/wiki/Club_Passim
 * 1960s Boston Strangler https://en.wikipedia.org/wiki/Boston_Strangler
+* 1984 Red Line Davis & Porter open https://en.wikipedia.org/wiki/Red_Line_(MBTA)#Station_listing
 * 1990 Heist at the Izzy https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft
 * 1991 Big Dig Start https://en.wikipedia.org/wiki/Big_Dig
 * 2004 Curse Reversed https://en.wikipedia.org/wiki/Curse_of_the_Bambino
-* 2007 Big Dig End https://en.wikipedia.org/wiki/Big_Dig
+* 2007 Big Dig Stop https://en.wikipedia.org/wiki/Big_Dig
 * 2007 Mooninite panic https://en.wikipedia.org/wiki/2007_Boston_Mooninite_panic
 * 2013 Marathon Bombing/Manhunt https://en.wikipedia.org/wiki/Boston_Marathon_bombing
-* 2015 Fish Guy https://www.esquire.com/sports/videos/a38190/boston-fishing-guy-video/
+* 2015 Sunfish Guy https://knowyourmeme.com/videos/126805
+* 2016 Johnny D's (Davis) Closes after 47 years https://johnnyds.com
 * 2023 Cop Slide https://en.wikipedia.org/wiki/Cop_slide
-* 2025 Awesome-Boston file initiated by knizer
+* 2025 awesome-boston file initiated by knizer
 
 Misc gems
 * Mapparium https://www.christianscience.com/find-us/visit-the-mother-church/visit-the-christian-science-plaza/how-do-you-see-the-world-experience
@@ -306,9 +313,11 @@ Misc gems
 * Is the Charles River safe for recreation? https://www.crwa.org/flagging-program
 
 Skip it
-* Encore Casio
-* Codzilla
-* Isabella Stewart Gardner Museum
-* Faneuil Hall/Quincy Market
-* King Richard's Faire
+* Encore Casio (trashy trashy trashy)
+* Codzilla (great name but overpriced, loud, too short)
+* Isabella Stewart Gardner Museum (beloved by some but not for me, too many exhibits are not accessible, weird collection that seldom speaks to me, why no labels on the art?)
+* Faneuil Hall/Quincy Market (A trap to extract currency from tired visitors)
+* King Richard's Faire (ticket fuckery (they oversell tickets and won't let folks who have paid in or refund them, plus history of kinda fashy vendors))
 * Any beach during black fly season
+* Boston - Tea Party Ship https://www.bostonteapartyship.com (not locally owned, sketchy)
+* Boston Trolly tours https://www.trolleytours.com/boston (Same owners as tea party)
