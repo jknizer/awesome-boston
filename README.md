@@ -98,6 +98,7 @@ Museums
 
 Parks/Hikes/Nature
 * Somerville tree map https://www.somervillema.gov/departments/ospcd/psuf/urban-forestry
+* Beach Water Quality https://www.mass.gov/info-details/interactive-beach-water-quality-dashboard
 
 
 Geeky/tech etc
@@ -114,6 +115,7 @@ Art
 * Boston public art map https://experience.arcgis.com/experience/c4772479d6a640b295f617f80928ed0f
 * Boston mural map https://www.boston.gov/departments/arts-and-culture/boston-mural-map
 * Cambridge public art map https://www.cambridgema.gov/arts/publicart/publicartmap
+* Cambridge - Central Square Art Walk https://theartwalkproject.com/central-square-art-walk
 
 Books
 * Somerville, Davis - Narrative Bookshop https://www.narrativebookshop.com
@@ -169,6 +171,7 @@ Bike
 * Bike Rental https://bluebikes.com
 * Critical Mass Boston http://bostoncriticalmass.org
 * Bikes Not Bombs https://bikesnotbombs.org
+* Bike network map https://experience.arcgis.com/experience/925eb7fd89c24c5f9c07bcc20ee9ea74/
 
 Languages
 * Portuguese https://maps-inc.org
@@ -248,6 +251,7 @@ Events/calendars
 * Kid focused events calendar https://communitykangaroo.com
 * Boston Central (kid focused, lots of recurring events) https://www.bostoncentral.com/
 * This Week Boston newsletter aka r/boston weekend thread https://thisweekboston.beehiiv.com/subscribe
+* Providence Eye culture Calendar https://pvdeye.org/events/category/culture-calendar/
 
 Subcultures
 * SCA (Scociety Creative Anachronism) https://carolingia.eastkingdom.org/
@@ -264,6 +268,7 @@ Subcultures
 * Burners/Firefly (art) https://www.bostonburners.org
 * Archers https://www.baystatearchers.com/?page_id=74
 * Free Fitness https://november-project.com/boston/
+* New England Randonneurs (long distance bicycles) https://ner.bike
   
 Comprehensive Lore
 * 1605 Europeans show up, unfortunately https://en.wikipedia.org/wiki/Massachusett
@@ -298,6 +303,7 @@ Misc gems
 * A People’s History of the New Boston - https://www.umasspress.com/9781625340764/a-peoples-history-of-the-new-boston/
 * Yoga/Meditation retrat https://kripalu.org/
 * Birthday party venues (kids, mostly) https://communitykangaroo.com/cambridge/birthdays/
+* Is the Charles River safe for recreation? https://www.crwa.org/flagging-program
 
 Skip it
 * Encore Casio
